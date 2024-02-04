@@ -8,7 +8,3 @@ Much like everyone does when doing some memory address hunting, I used Cheat Eng
 
 # Pages
 On the right side you should see a section where you can select a page to read.
-
-<p align="center">
-    <img src="https://github.com/shadax1/wiki/blob/main/test/megamaricover.jpg"/>
-</p>
