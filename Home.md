@@ -6,7 +6,7 @@ A lot of the information presented is purely how I interpreted the game's memory
 
 Much like everyone does when doing some memory address hunting, I used Cheat Engine (v7.5) to get the job done.  
 
-## Pages
+# Pages
 On the right side you should see a section where you can select a page to read.
 
 <p align="center">
