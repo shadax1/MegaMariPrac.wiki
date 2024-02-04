@@ -1,4 +1,4 @@
-When the game is focused, it "reserves" the keyboard for itself by binding every key internally to a static memory of `1 byte` per key. As a result, when using another application's hotkey while the game is focused, nothing will happen. For instance, `Shift+Win+S` is a hotkey combination that lets you capture a region on Windows; however, while the game is focused, this shortcut won't do anything.
+When the game is focused, it "reserves" the keyboard for itself by binding every key internally to a static memory address of `1 byte` per key. As a result, when using another application's hotkey while the game is focused, nothing will happen. For instance, `Shift+Win+S` is a hotkey combination that lets you capture a region on Windows; however, while the game is focused, this shortcut won't do anything.
 
 This concept leads to the inability to create hotkeys for the practice tool the "traditional way", leaving us with only 1 solution: fighting fire with fire aka using the game's static addresses of each key to do an action upon being pressed.
 
