@@ -5,7 +5,7 @@ This concept leads to the inability to create hotkeys for the practice tool the 
 As explained, one key will have a dedicated static memory address of `1 byte`. That byte will be at `0` when the key isn't pressed and `128` when pressed.
 
 ## Keys and addresses
-Assuming we use the base static address `megamari.exe+E3400`, we can add one of the following offsets to find "modifier keys", which are used for hotkey combinations:
+Assuming we use the base static address `megamari.exe+E3400`, we can add one of the following offsets to find "modifier keys" which are used for hotkey combinations:
 | Modifier key | Address |
 |:---:|:---:|
 |LShift|`0xB2`|
